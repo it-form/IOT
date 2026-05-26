@@ -6,7 +6,7 @@ on:
       - main
 
 jobs:
-  analyse:
+  analyse-log:
     runs-on:
        - self-hosted
        - linux
