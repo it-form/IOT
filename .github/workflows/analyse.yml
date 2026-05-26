@@ -21,7 +21,7 @@ jobs:
           chmod +x scripts/logs.sh
           ./scripts/logs.sh
 
-      - name: Sauvegarder le rapport
+      - name: Sauvegarde du rapport
         uses: actions/upload-artifact@v4
         with:
           name: rapport-logs
